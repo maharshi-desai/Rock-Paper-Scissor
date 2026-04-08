@@ -1,0 +1,73 @@
+/* Full page center */
+#outermost {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+/* Main game title */
+.title {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Subtitle (score label) */
+.score-title {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+
+/* Score */
+h2 {
+  margin: 8px 0;
+}
+
+/* Moves section */
+div h3 {
+  margin: 5px 0;
+}
+
+button {
+  font-size: 20px;
+  padding: 10px 15px;
+  margin: 10px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.1s ease, background 0.2s ease;
+}
+
+/* Hover effect */
+button:hover {
+  transform: scale(1.1);
+  background-color: #f0f0f0;
+}
+
+/* Reset button */
+button:last-of-type {
+  background-color: #222;
+  color: white;
+  font-size: 14px;
+  padding: 8px 12px;
+}
+
+button:last-of-type:hover {
+  background-color: #444;
+}
+
+/* History box */
+div > div {
+  margin-top: 20px;
+  padding: 10px;
+  border-top: 2px solid #ccc;
+}
+
+/* History text */
+p {
+  margin: 4px 0;
+  font-size: 14px;
+}
